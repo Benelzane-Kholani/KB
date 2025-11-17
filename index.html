@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kholani Benelzane | Software Developer Portfolio</title>
+    <!-- Load Bootstrap 5.3.8 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Load Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="src/css/style.css">
+  </head>
+  
+  <body class="d-flex flex-column min-vh-100" data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="56">
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg sticky-top py-3" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand logo fw-bold" href="#">KHOLANI BENELZANE</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <h1 class="text-white"><i class="bi bi-list"></i></h1>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Portfolio</a></li> 
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li> 
+            <li class="nav-item ms-lg-3"> 
+              <a class="btn btn-custom-accent fw-bold" href="#contact">Hire Me</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-fluid">
+    <!-- 1. Hero Section -->
+    <header class="bg-dark text-white vh-100 vh-sm-65 d-flex align-items-center py-5 position-relative" id="home">
+      <div class="container">
+        <!-- Using Bootstrap Row/Col structure -->
+        <div class="row align-items-center justify-content-start">
+          <div class="col-lg-7 col-md-9 mb-5 mb-lg-0">
+            <p class="text-accent fw-bold lead mb-2">Hello, I'm Kholani Benelzane.</p>
+            
+            <h1 class="display-3 fw-bolder">
+              <span class="text-accent">Software developer</span> Based In Pretoria.
+            </h1>
+            
+            <p class="lead my-4 text-secondary">
+              I specialize in frontend and backend development, translating complex requirements into robust, tested, and maintainable code. 
+            </p>
+            
+            <div class="d-grid d-sm-block gap-2">
+              <a href="#projects" class="btn btn-custom-accent btn-lg px-4 me-sm-3 fw-bold">Review My Portfolio</a>
+              <a href="#" class="btn btn-outline-light btn-lg px-4">Download Resume (PDF)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. Projects Section -->
+    <section class="py-5" id="projects">
+      <div class="container">
+        <h2 class="display-4 text-center mb-5 fw-light">Featured Portfolio Projects</h2>
+        
+        <!-- Using Bootstrap Row/Col structure for project cards -->
+        <div class="row g-4">
+          
+          <div class="col-lg-4 col-md-6">
+            <div class="card shadow-lg h-100 project-card">
+              <div class="card-body">
+                <h5 class="card-title fw-bold text-accent">text-image-encryption</h5>
+                <h6 class="card-subtitle mb-2 text-secondary">React, Node.js, NextJs, TypeScript</h6>
+                <p class="card-text">A lightweight, web-based application that allows users to encrypt and decrypt text and image files securely. </p>
+                <a href="https://github.com/Benelzane-Kholani/text-image-encryption" class="card-link btn btn-sm btn-outline-light me-2" target="_blank">View Code</a>
+                <a href="https://text-image-encryption.vercel.app/" class="card-link btn btn-sm btn-custom-accent" target="_blank">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card shadow-lg h-100 project-card">
+              <div class="card-body">
+                <h5 class="card-title fw-bold text-accent">salahupdate</h5>
+                <h6 class="card-subtitle mb-2 text-secondary">PHP, Symfony, MySQL, Bootstrap</h6>
+                <p class="card-text">MVC Symfony project to update Mosque prayer times for local people. Demostrates MVC pattern and Web app security.</p>
+                <a href="https://github.com/Benelzane-Kholani/salahupdate" class="card-link btn btn-sm btn-outline-light me-2" target="_blank">View Code</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card shadow-lg h-100 project-card">
+              <div class="card-body">
+                <h5 class="card-title fw-bold text-accent">Hospital Appointment App</h5>
+                <h6 class="card-subtitle mb-2 text-secondary">Springboot, Java, API Integration, Angular</h6>
+                <p class="card-text">A java springboot application that demonstrates domain driven design and test driven development.</p>
+                <a href="https://github.com/Benelzane-Kholani/Hospital-Appointment-App-ADP3" class="card-link btn btn-sm btn-outline-light me-2" target="_blank">View Code</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card shadow-lg h-100 project-card">
+              <div class="card-body">
+                <h5 class="card-title fw-bold text-accent">Solar panel bootstrap site</h5>
+                <h6 class="card-subtitle mb-2 text-secondary">Bootstrap, HTML5, CSS3.</h6>
+                <p class="card-text">Solar panel landing page site demonstrating proficiency in HTML5, CSS3 and Bootstrap with focus on quality UI/UX design.</p>
+                <a href="https://github.com/Benelzane-Kholani/Solar" class="card-link btn btn-sm btn-outline-light me-2" target="_blank">View Code</a>
+                <a href="https://benelzane-kholani.github.io/Solar/" class="card-link btn btn-sm btn-custom-accent" target="_blank">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card shadow-lg h-100 project-card">
+              <div class="card-body">
+                <h5 class="card-title fw-bold text-accent">Real estate landing page</h5>
+                <h6 class="card-subtitle mb-2 text-secondary">Bootstrap, HTML5, CSS3.</h6>
+                <p class="card-text">Real estate agent landing page, this site demonstrates my UI/UX design skills with focus on typography and color usage.</p>
+                <a href="https://github.com/Benelzane-Kholani/JaneDoe" class="card-link btn btn-sm btn-outline-light me-2" target="_blank">View Code</a>
+                <a href="https://benelzane-kholani.github.io/JaneDoe/" class="card-link btn btn-sm btn-custom-accent" target="_blank">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card shadow-lg h-100 project-card">
+              <div class="card-body">
+                <h5 class="card-title fw-bold text-accent">Java client server implementation</h5>
+                <h6 class="card-subtitle mb-2 text-secondary">Java, Sockets, Streams.</h6>
+                <p class="card-text">Java basic client and server application. Client and server in Java demostrating communication with sockets and streams.</p>
+                <a href="https://github.com/Benelzane-Kholani/java-basic-client-server" class="card-link btn btn-sm btn-outline-light me-2" target="_blank">View Code</a>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-secondary opacity-25">
+    
+    <!-- 3. Skills Section (Services / Skill-Set) -->
+    <section class="py-5" id="services">
+      <div class="container">
+        <h2 class="display-5 fw-bold mb-5">Technology Stack <br><span class="text-secondary fw-normal">Skill-Set</span></h2>
+        
+        <!-- Using Bootstrap Row/Col structure for skill cards -->
+        <div class="row g-4">
+          
+          <div class="col-lg-4 col-md-6">
+            <div class="skill-card rounded">
+                <i class="bi bi-file-earmark-code skill-icon"></i>
+                <h5 class="fw-bold mt-3">JavaScript / TypeScript</h5>
+                <p class="text-white small mt-3">Built type safe Typescript apps. As a software engineer intern at Craze environmental. I built and maintained programs with typescript.</p>
+            </div>
+          </div>
+          
+          <div class="col-lg-4 col-md-6">
+            <div class="skill-card rounded">
+                <i class="bi bi-braces skill-icon"></i>
+                <h5 class="fw-bold mt-3">React / Next JS Development</h5>
+                <p class="text-white small mt-3">Building fast and maintainable user interfaces using React, coupled with Next.js framework.</p>
+            </div>
+          </div>
+          
+          <div class="col-lg-4 col-md-6">
+            <div class="skill-card rounded">
+                <i class="bi bi-server skill-icon"></i>
+                <h5 class="fw-bold mt-3">Back-end Development (APIs)</h5>
+                <p class="text-white small mt-3">Designing, implementing and consuming restful APIs with Symfony PHP and Node js.</p>
+            </div>
+          </div>
+          
+          <div class="col-lg-4 col-md-6">
+            <div class="skill-card rounded">
+                <i class="bi bi-database skill-icon"></i>
+                <h5 class="fw-bold mt-3">Database Management</h5>
+                <p class="text-white small mt-3">Proficiency in SQL (MySQL) and SQLite database design and optimization for transactional integrity.</p>
+            </div>
+          </div>
+          
+          <div class="col-lg-4 col-md-6">
+            <div class="skill-card rounded">
+                <i class="bi bi-git skill-icon"></i>
+                <h5 class="fw-bold mt-3">Git Version Control</h5>
+                <p class="text-white small mt-3">Leveraging Git and GitHub for collaborative development, robust branching strategies, and continuous integration workflows.</p>
+            </div>
+          </div>
+          
+          <div class="col-lg-4 col-md-6">
+            <div class="skill-card rounded">
+                <i class="bi bi-palette skill-icon"></i>
+                <h5 class="fw-bold mt-3">UI/UX and Design Systems</h5>
+                <p class="text-white small mt-3">Translating design mockups into pixel-perfect, accessible code using Bootstrap and modern utility-first CSS (TailwindCSS).</p>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+    
+    <hr class="border-secondary opacity-25">
+
+    <!-- 4. Contact Section -->
+    <section class="py-5" id="contact">
+      <div class="container">
+        <h2 class="display-5 fw-bold mb-5">Connect with me</h2>
+        
+        <!-- Using Bootstrap Row/Col structure for the form layout -->
+        <div class="row justify-content-start">
+          <div class="col-lg-6 col-md-8">
+            <p class="lead mb-4 text-secondary">
+              I am currently open to new opportunities for Software Developer roles. Let's connect!
+            </p>
+            
+            
+            <div class="mt-5">
+              <p class="small text-muted mb-3">...or find me online</p>
+              <a href="https://www.linkedin.com/in/kholani-benelzane-a8720b33a/" class="text-accent mx-2 h4"><i class="bi bi-linkedin"></i></a>
+              <a href="https://github.com/Benelzane-Kholani" class="text-accent mx-2 h4"><i class="bi bi-github"></i></a>            </div>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+     </div>
+
+    <!-- 5. Footer -->
+    <footer class="py-3 mt-auto border-top border-secondary opacity-25">
+        <div class="container text-center">
+            <small class="text-white">&copy; 2025 Kholani Benelzane | Built with Bootstrap 5.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <script>
+      // Optional: Add a class to the navbar on scroll to make it solid dark after the hero
+      document.addEventListener('scroll', function() {
+        const navbar = document.getElementById('mainNav');
+        if (window.scrollY > 100) {
+          navbar.style.backgroundColor = 'var(--primary-dark-bg)';
+        } else {
+          navbar.style.backgroundColor = 'transparent';
+        }
+      });
+    </script>
+  </body>
+</html>
